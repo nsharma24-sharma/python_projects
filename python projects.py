@@ -161,7 +161,7 @@
 #     if "_" not in guessed:
 #         print(display_hangman(tries))
 #         print("You guessed the word:", word)
-#         print("🎉 Congratulations, you won!")
+#         print("Congratulations, you won!")
 #     else:
 #         print(display_hangman(tries))
 #         print("Game over! The word was:", word)
@@ -213,7 +213,7 @@
 #             print("You win this round! ")
 #             user_score += 1
 #         elif user_roll < comp_roll:
-#             print("Computer wins this round! ❌")
+#             print("Computer wins this round! ")
 #             comp_score += 1
 #         else:
 #             print("It's a tie this round! ")
@@ -316,7 +316,7 @@
 
 # import random
 
-# print("🎉 Welcome to Kaun Banega Crorepati! 🎉")
+# print(" Welcome to Kaun Banega Crorepati! ")
 # print("You will be asked 5 questions. Each correct answer gives ₹10,000, and a wrong one deducts ₹5,000.")
 # lifeline_used = False
 # score = 0#initializing linelie and score
@@ -467,19 +467,19 @@
 #     user_answer = input("Enter your answer (A/B/C/D): ").strip().upper()
 
 #     if user_answer == q["answer"]:
-#         print("✅ Correct!")
+#         print(" Correct!")
 #         score += 10000
 #     else:
-#         print(f"❌ Wrong! The correct answer was: {q['answer']}")
+#         print(f" Wrong! The correct answer was: {q['answer']}")
 #         score -= 5000
 
-# print(f"\n🏁 Game Over! Your total winning is ₹{score}")
+# print(f"\n Game Over! Your total winning is ₹{score}")
 
 
 # ####random module 
 # # The random module in Python is used to generate random numbers and perform random operations like shuffling, selecting items, etc. Here's a breakdown of the main functions (modules) inside random that you might use:
 
-# # ✅ Common Functions in random module:
+# #  Common Functions in random module:
 # # Function	What it Does	Example
 # # random()	Returns a float between 0.0 and 1.0	random.random() → 0.6253
 # # randint(a, b)	Returns a random integer from a to b (inclusive)	random.randint(1, 10) → 7
@@ -491,7 +491,7 @@
 # # uniform(a, b)	Returns a random float between a and b	random.uniform(1.5, 2.5) → 2.03
 # # seed(x)	Seeds the random number generator (makes results reproducible)	random.seed(10)
 
-# # 🎯 Most Useful for KBC Game
+# #  Most Useful for KBC Game
 # # random.sample() → to pick 5 different questions
 
 # # random.choice() → if you want to pick 1 random element
@@ -540,4 +540,5 @@ if user_score> computer_score:
 elif user_score < computer_score:
     print("Computer won the game!")
 else:
+
     print("It's a draw!")
